@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Grok Delete File Uploads",
+  "version": "1.0.0",
+  "description": "Adds a button to delete all uploaded files on grok.com/files.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://grok.com/files*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}
